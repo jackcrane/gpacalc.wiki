@@ -14,5 +14,4 @@ Settings:
 Fun MySchoolApp GPACalculator Trivia:
 
 * The first version of the software was uploaded to GitHub on May 8th, 2019, by Jack Crane. CJ Replogle before this had made a similar calculator using Microsoft Excel but this was very private and also a pain to use.
-* This wiki was made in the AP Computer Science Principles class while we watched a video on automated cars. (Don't worry I paid attention ;) )
 * The Stanford Car won $2,000,000
