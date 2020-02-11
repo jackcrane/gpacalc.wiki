@@ -9,13 +9,16 @@
 
 <img src="https://raw.githubusercontent.com/jackcrane/gpacalc/master/marketing/output.PNG" width="400px">
 
+
 * Grade Detail Modal:
 
 <img src="https://raw.githubusercontent.com/jackcrane/gpacalc/master/marketing/outputModal.PNG" width="400px">
 
+
 * Grade output on class pages:
 
 <img src="https://raw.githubusercontent.com/jackcrane/gpacalc/master/marketing/bbOutput.PNG" width="400px">
+
 
 ## Settings:
 
